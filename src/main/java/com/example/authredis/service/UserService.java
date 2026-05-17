@@ -1,6 +1,8 @@
-package com.example.authredis.user;
+package com.example.authredis.service;
 
-import com.example.authredis.web.NotFoundException;
+import com.example.authredis.dto.user.UserResponse;
+import com.example.authredis.repository.UserRepository;
+import com.example.authredis.exception.NotFoundException;
 import org.springframework.cache.annotation.Cacheable;
 import org.springframework.stereotype.Service;
 import org.springframework.transaction.annotation.Transactional;

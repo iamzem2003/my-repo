@@ -1,4 +1,4 @@
-package com.example.authredis.web;
+package com.example.authredis.exception;
 
 public class BadRequestException extends RuntimeException {
 

@@ -1,4 +1,4 @@
-package com.example.authredis.auth;
+package com.example.authredis.dto.auth;
 
 public record AuthResponse(
         String message,

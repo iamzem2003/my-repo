@@ -1,9 +1,12 @@
-package com.example.authredis.auth;
+package com.example.authredis.service;
 
-import com.example.authredis.user.User;
-import com.example.authredis.user.UserRepository;
-import com.example.authredis.web.BadRequestException;
-import com.example.authredis.web.UnauthorizedException;
+import com.example.authredis.dto.auth.AuthResponse;
+import com.example.authredis.dto.auth.LoginRequest;
+import com.example.authredis.dto.auth.RegisterRequest;
+import com.example.authredis.model.User;
+import com.example.authredis.repository.UserRepository;
+import com.example.authredis.exception.BadRequestException;
+import com.example.authredis.exception.UnauthorizedException;
 import org.springframework.cache.annotation.CacheEvict;
 import org.springframework.security.crypto.password.PasswordEncoder;
 import org.springframework.stereotype.Service;

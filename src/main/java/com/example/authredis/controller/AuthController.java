@@ -1,5 +1,9 @@
-package com.example.authredis.auth;
+package com.example.authredis.controller;
 
+import com.example.authredis.dto.auth.AuthResponse;
+import com.example.authredis.dto.auth.LoginRequest;
+import com.example.authredis.dto.auth.RegisterRequest;
+import com.example.authredis.service.AuthService;
 import jakarta.validation.Valid;
 import org.springframework.http.HttpStatus;
 import org.springframework.web.bind.annotation.PostMapping;

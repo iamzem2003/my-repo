@@ -1,4 +1,4 @@
-package com.example.authredis.auth;
+package com.example.authredis.dto.auth;
 
 import jakarta.validation.constraints.Email;
 import jakarta.validation.constraints.NotBlank;

@@ -1,4 +1,4 @@
-package com.example.authredis.user;
+package com.example.authredis.model;
 
 import jakarta.persistence.Column;
 import jakarta.persistence.Entity;

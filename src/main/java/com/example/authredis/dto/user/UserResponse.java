@@ -1,5 +1,6 @@
-package com.example.authredis.user;
+package com.example.authredis.dto.user;
 
+import com.example.authredis.model.User;
 import java.io.Serializable;
 import java.time.Instant;
 
